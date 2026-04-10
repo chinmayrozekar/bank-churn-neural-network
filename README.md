@@ -44,7 +44,7 @@ Customer churn reduces recurring revenue and raises acquisition costs. Banks nee
 Python · Pandas · NumPy · TensorFlow/Keras · Scikit-learn · imbalanced-learn (SMOTE) · Matplotlib · Seaborn
 
 ## Code
-Notebook: [`Project4_BankChurnPrediction_IntroductionToNeuralNetworks_ChinmayRozekar.ipynb`](Project4_BankChurnPrediction_IntroductionToNeuralNetworks_ChinmayRozekar.ipynb)
+Notebook: [`Bank_Churn_Prediction.ipynb`](Bank_Churn_Prediction.ipynb)
 
 ---
 *Author: Chinmay Rozekar*
